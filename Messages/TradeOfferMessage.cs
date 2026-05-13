@@ -16,6 +16,7 @@ public struct TradeOfferMessage : INetMessage, IPacketSerializable
     public int[] relicIndices;
 
     public bool ShouldBroadcast => true;
+    public bool ShouldBuffer => false;
     public NetTransferMode Mode => NetTransferMode.Reliable;
     public LogLevel LogLevel => LogLevel.Debug;
 

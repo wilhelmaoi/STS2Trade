@@ -18,6 +18,7 @@ public struct TradeConfigMessage : INetMessage, IPacketSerializable
     public int MaxRelicSlots;
 
     public bool ShouldBroadcast => true;
+    public bool ShouldBuffer => false;
     public NetTransferMode Mode => NetTransferMode.Reliable;
     public LogLevel LogLevel => LogLevel.Debug;
 

@@ -7,6 +7,7 @@ namespace STS2Trade.Messages;
 public struct TradeCancelMessage : INetMessage, IPacketSerializable
 {
     public bool ShouldBroadcast => true;
+    public bool ShouldBuffer => false;
     public NetTransferMode Mode => NetTransferMode.Reliable;
     public LogLevel LogLevel => LogLevel.Debug;
 

@@ -10,6 +10,7 @@ public struct GiveGoldMessage : INetMessage, IPacketSerializable
     public int amount;
 
     public bool ShouldBroadcast => true;
+    public bool ShouldBuffer => false;
     public NetTransferMode Mode => NetTransferMode.Reliable;
     public LogLevel LogLevel => LogLevel.Debug;
 

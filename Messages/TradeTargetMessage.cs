@@ -10,6 +10,7 @@ public struct TradeTargetMessage : INetMessage, IPacketSerializable
     public ulong targetPlayerId;
 
     public bool ShouldBroadcast => true;
+    public bool ShouldBuffer => false;
     public NetTransferMode Mode => NetTransferMode.Reliable;
     public LogLevel LogLevel => LogLevel.Debug;
 
